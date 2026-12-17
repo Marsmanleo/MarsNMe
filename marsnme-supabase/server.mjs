@@ -38,14 +38,22 @@ const PROFILE_CONFIGS = {
     defaultPort: 18791,
     gatewayDir: 'toto-mcp-gateway',
     publicHostSuffix: 'toto-mcp.marsgroup.asia',
-    sourceWhitelist: ['perplexity', 'cursor', 'warp', 'openclaw', 'grok'],
+    sourceWhitelist: ['perplexity', 'cursor', 'warp', 'openclaw', 'hermes', 'draft', 'grok', 'omp', 'pi', 'manus', 'orca'],
     recallBodyEnum: ['toto', 'system'],
     digestDefaultOrigin: 'hermes-toto-digest',
     memoryIngestToolName: 'memory_ingest',
     memoryIngestLegacyToolNames: ['toto_memory_ingest'],
     memoryIngestDefaultSourceFile: 'Toto/Memory/Ingest/auto.md',
     memoryIngestDefaultOrigin: 'warp-toto',
-    memoryIngestOriginEnum: null,
+    memoryIngestOriginEnum: [
+      'perplexity-toto',
+      'cursor-toto',
+      'warp-toto',
+      'omp-toto',
+      'manus-toto',
+      'leo-manual',
+      'hermes-toto-digest'
+    ],
     memoryIngestFixedTags: ['toto', 'insight']
   }
 };
